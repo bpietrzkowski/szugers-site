@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polityka prywatności — Szugers dla Chrome</title>
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1b1b1f; --soft: #5d5c63; --line: #dcdae2; --card: #f4f2f8; --accent: #6750a4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f0e13; --fg: #e9e5de; --soft: #a9a49b; --line: #2e2c38; --card: #17161d; --accent: #d0bcff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 20px 18px 56px; background: var(--bg); color: var(--fg);
+         font: 16px/1.6 "Segoe UI", Roboto, system-ui, -apple-system, sans-serif; }
+  main { max-width: 74ch; margin: 0 auto; }
+  h1 { font-size: 23px; margin: 0 0 4px; font-weight: 650; }
+  h2 { font-size: 18px; margin: 30px 0 8px; font-weight: 650; border-bottom: 1px solid var(--line); padding-bottom: 5px; }
+  h3 { font-size: 15.5px; margin: 20px 0 4px; font-weight: 650; }
+  p, li { font-size: 15px; }
+  .sub { color: var(--soft); font-size: 14px; margin: 0 0 18px; }
+  .lead { background: var(--card); border-left: 3px solid var(--accent); border-radius: 8px; padding: 12px 14px; margin: 16px 0 22px; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0 18px; font-size: 14px; }
+  th, td { border: 1px solid var(--line); padding: 7px 9px; text-align: left; vertical-align: top; }
+  th { background: var(--card); }
+  ul { padding-left: 20px; }
+  li { margin: 4px 0; }
+  code { font-family: ui-monospace, Consolas, monospace; font-size: .9em; background: var(--card); padding: 1px 5px; border-radius: 4px; }
+  .foot { color: var(--soft); font-size: 13.5px; margin-top: 30px; border-top: 1px solid var(--line); padding-top: 12px; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Polityka prywatności rozszerzenia Szugers dla Chrome</h1>
+<p class="sub">Wersja 1.0 z 31 grudnia 2026 roku. Dotyczy rozszerzenia „Szugers” z Chrome Web Store.
+Aplikację na telefon i zegarek opisuje <a href="../polityka-prywatnosci.html">osobna polityka</a>.
+<a href="#en" lang="en">English version below</a>.</p>
+
+<div class="lead">
+<b>Najważniejsze.</b> Rozszerzenie pokazuje na dużym ekranie dziennik z aplikacji Szugers na Twoim telefonie. Dane przychodzą
+przez szyfrowane połączenie Bluetooth i są w pamięci okna do jego zamknięcia. Rozszerzenie nie łączy się z internetem
+i nie wysyła danych nikomu, także twórcy.
+</div>
+
+<h2>1. Kto udostępnia rozszerzenie</h2>
+<p>Twórca: Bartosz Pietrzkowski, pod marką Szugers (<a href="https://szugers.com/">szugers.com</a>).
+Kontakt w sprawach prywatności: <a href="mailto:uwagi@szugers.com">uwagi@szugers.com</a>. Twórca nie otrzymuje Twoich danych,
+nie prowadzi serwera i nie ma do nich dostępu.</p>
+
+<h2>2. Jakie dane pokazuje okno</h2>
+<p>Są to dane o zdrowiu z Twojego dziennika: odczyty glukozy, dawki insuliny, posiłki, tętno, kroki, sen, ćwiczenia i wpisane
+wyniki HbA1c. Okno dostaje je z Twojego telefonu albo z pliku kopii, który sam wybierzesz.</p>
+<p>Używa ich tylko do tego, żeby narysować wykresy, zestawienia i raporty do wydruku w tym oknie. Nie ma reklam, statystyk użycia
+ani profilowania.</p>
+
+<h2>3. Zgoda</h2>
+<p>Zanim połączysz telefon albo otworzysz plik, okno opisuje te dane i prosi o zgodę. Bez niej pokazuje tylko dane przykładowe.</p>
+<p>Zgodę cofniesz w Ustawieniach okna albo na ekranie startowym przyciskiem „Cofnij zgodę i wyczyść ten komputer”. Usuwa on z tego
+Chrome sparowane telefony, klucze, ustawienia, kopię dziennika i dziennik łącza.</p>
+
+<h2>4. Gdzie są dane i jak długo</h2>
+<table>
+<tr><th>Co</th><th>Gdzie</th><th>Jak długo</th></tr>
+<tr><td>Dziennik z telefonu albo z pliku</td><td>Pamięć okna</td><td>Do zamknięcia okna albo użycia „Zamknij dane”</td></tr>
+<tr><td>Kopia ostatniego stanu dziennika</td><td>Dysk komputera, zaszyfrowana (AES-GCM, klucza nie da się wyeksportować z przeglądarki). Powstaje tylko po
+zaznaczeniu „To jest mój komputer”; ten przełącznik jest domyślnie wyłączony</td><td>Do wyłączenia przełącznika, użycia „Zamknij dane” albo cofnięcia zgody</td></tr>
+<tr><td>Nazwa telefonu i klucz parowania</td><td>Pamięć rozszerzenia w tym Chrome</td><td>Do użycia „Zapomnij” albo cofnięcia zgody</td></tr>
+<tr><td>Układ pulpitów, kolory, rozmiar okna, data zgody</td><td>Pamięć rozszerzenia w tym Chrome</td><td>Do cofnięcia zgody</td></tr>
+<tr><td>Dziennik łącza: godziny i kroki łączenia, błędy (bez danych z telefonu i bez kluczy)</td><td>Pamięć rozszerzenia w tym Chrome</td><td>Ostatnie 3000 wpisów, do cofnięcia zgody</td></tr>
+</table>
+<p>Usunięcie rozszerzenia z Chrome także usuwa jego ustawienia, klucze i kopię. Raporty zapisane jako PDF i parowanie Bluetooth
+w systemie komputera usuwasz osobno.</p>
+
+<h2>5. Połączenie z telefonem</h2>
+<p>Telefon wskazujesz sam w oknie wyboru Chrome i porównujesz 6 cyfr na obu ekranach. Całe połączenie jest szyfrowane kluczem
+powstałym przy parowaniu. Zasady bezpieczeństwa rozszerzenia blokują wszystkie połączenia sieciowe.</p>
+
+<h2>6. Komu przekazujemy dane</h2>
+<p>Nikomu. Rozszerzenie nie sprzedaje danych, nie udostępnia ich i nie używa do oceny zdolności kredytowej. Korzystanie z danych jest
+zgodne z zasadami danych użytkownika Chrome Web Store, w tym z wymogiem ograniczonego użycia (Limited Use).</p>
+
+<h2>7. Uprawnienia</h2>
+<p>Rozszerzenie ma jedno uprawnienie: <code>storage</code>, czyli zapis ustawień i kluczy parowania w Chrome. Nie ma dostępu do stron,
+które odwiedzasz.</p>
+
+<h2>8. Zastrzeżenie medyczne</h2>
+<p>Szugers nie jest wyrobem medycznym. Pokazuje zapisane dane, nie podpowiada dawek i nie zastępuje porady lekarza.</p>
+
+<h2>9. Zmiany</h2>
+<p>Gdy zmieni się zakres danych albo sposób ich użycia, zmienimy tę stronę i okno poprosi o zgodę jeszcze raz.</p>
+
+<section id="en" lang="en">
+<h2>English version</h2>
+<p>Szugers for Chrome shows, on a larger screen, the diabetes diary kept in the Szugers app on the user's own Android phone. It is read-only.</p>
+<ul>
+<li><b>Data:</b> health information from the user's diary: glucose readings, insulin doses, meals, heart rate, steps, sleep, exercise and HbA1c results the user entered.</li>
+<li><b>Source:</b> the user's own phone over an end-to-end encrypted Bluetooth connection, or a backup file the user picks.</li>
+<li><b>Purpose:</b> only to draw charts, summaries and printable reports in this window. No ads, analytics or profiling.</li>
+<li><b>Consent:</b> the window describes the data and asks for consent before a phone is connected or a file is opened. Consent can be withdrawn in Settings or on the start screen, which also erases everything the extension stored in Chrome.</li>
+<li><b>Storage:</b> in the window's memory until it is closed. An encrypted copy is kept on disk only if the user turns on “To jest mój komputer” (This is my computer), which is off by default. The extension also stores pairing keys, view settings and a connection log without health data.</li>
+<li><b>Sharing:</b> none. The extension makes no network connections (they are blocked by its content security policy) and sends nothing to the developer or anyone else. Data is never sold or used for creditworthiness or lending.</li>
+<li><b>Limited Use:</b> the use of information complies with the Chrome Web Store User Data Policy, including the Limited Use requirements.</li>
+<li><b>Contact:</b> <a href="mailto:uwagi@szugers.com">uwagi@szugers.com</a>. Szugers is not a medical device and gives no dosing advice.</li>
+</ul>
+</section>
+
+<p class="foot">Szugers dla Chrome. Wersja polityki 1.0 z 31 grudnia 2026.</p>
+</main>
+</body>
+</html>
